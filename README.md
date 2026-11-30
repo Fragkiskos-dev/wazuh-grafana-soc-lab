@@ -1,5 +1,3 @@
-# wazuh-grafana-soc-lab
-
 # 🛡️ Enterprise-Style SOC Home Lab (Wazuh, Grafana, Splunk & Suricata)
 
 A hands-on Security Operations Center (SOC) home lab designed to simulate real-world Tier-1/Tier-2 alert triage, host-based intrusion detection, network traffic inspection, and adversary emulation mapped to the **MITRE ATT&CK** framework.
