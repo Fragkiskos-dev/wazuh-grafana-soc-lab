@@ -1,0 +1,1 @@
+# wazuh-grafana-soc-lab
