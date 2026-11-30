@@ -43,6 +43,9 @@ Executed simulated Windows attack behaviors on lab endpoints to validate rule fi
 ---
 
 ## 📸 Dashboard Previews
-*(Tip: Upload your two screenshots to an `/images` folder in your repo and link them below!)*
-* `images/grafana-soc-overview.png` – Custom Grafana Wazuh SOC Overview
-* `images/wazuh-threat-hunting.png` – Wazuh Threat Hunting & MITRE ATT&CK Breakdown
+
+### Custom Grafana SOC Overview
+![Grafana SOC Overview](grafana-soc-overview.png)
+
+### Wazuh Threat Hunting & MITRE ATT&CK Breakdown
+![Wazuh Threat Hunting](wazuh-threat-hunting.png)
